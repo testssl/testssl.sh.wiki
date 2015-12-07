@@ -1,6 +1,6 @@
 
 ### NAME 
-   testssl.sh -- check SSL/TLS servers
+   testssl.sh -- check encryption of SSL/TLS servers
 
 
 ### SYNTAX
