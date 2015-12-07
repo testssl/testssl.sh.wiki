@@ -98,9 +98,9 @@ fixme
 
 ### FILES
 
-**etc/*pem**             Certificate stores from Linux, Mozilla Firefox, Windows 7, JDK 8
+**etc/*pem**              Certificate stores from Linux, Mozilla Firefox, Windows 7, JDK 8
 
-**etc/mapping-rfc.txt**  provides a file with mapping from OpenSSL Cipher Suites Names to the one from IANA / used in the RFCs
+**etc/mapping-rfc.txt**   provides a file with mapping from OpenSSL cipher suites names to the ones from IANA / used in the RFCs
 
 ### AUTHORS
 
