@@ -1,5 +1,10 @@
-Welcome to the testssl.sh wiki (testpage).
+Welcome to the testssl.sh wiki.
 
-_123_
+[Usage: Documentation](Usage-Documentation)
+
+[Findings: HowTo Fix'em](Findings:-HowTo-Fix'em)
+
+[Coding Style](Coding-Style)
+
 
 
