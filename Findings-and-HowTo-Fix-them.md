@@ -6,10 +6,9 @@ Found a bug. Good -- yes, seriously! In the end it'll make testssl.sh better. Yo
 * provide extended debugging info for others
 * debug yourself
 
-
 ### file a proper bug report
 
-* containing an ip address, testssl.sh version and the openssl version so that we can reproduce the error. If you're hesitant to publicly advertise the IP address, use my mail address in the script.
+* containing an ip address, testssl.sh version, openssl version and operating system, so that we can reproduce the error. If you're hesitant to publicly advertise the IP address, use my mail address in the script.
 
 Without those information I'll likely close the issue.
 
