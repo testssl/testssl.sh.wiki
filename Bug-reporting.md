@@ -1,7 +1,7 @@
 
-### How to report bugs ###
+## How to report bugs ##
 
-Found a bug. Good -- yes, seriously! In the end it'll make testssl.sh better. You have three choices if you want to help.
+Found a bug. Good -- yes, seriously! In the end it'll make testssl.sh better. 
 
 Needed info:
   1. testssl version from the banner (testssl.sh -b 2>/dev/null | head -4 | tail -1)
@@ -15,3 +15,5 @@ Internal IPs are not useful as the bug likely can't be reproduced.
 If you're hesitant to publicly advertise the target IP address, please use my mail address in the script (``grep SWCONTACT testssl.sh``). Please file a bug @ github anyway, just omit the IP address.
 
 Without those information I'll likely close the issue.
+
+If you want to debug yourself or want to provide more info see https://github.com/drwetter/testssl.sh/wiki/Findings-and-HowTo-Fix-them
