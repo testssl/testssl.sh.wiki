@@ -168,5 +168,5 @@ Known ones and interface for filing new ones: https://testssl.sh/bugs.
 
 ### SEE ALSO
 
-ciphers(1), openssl(1), [Will Hunt's description](https://www.4armed.com/blog/doing-your-own-ssl-tls-testing/)
+ciphers(1), openssl(1)
 
