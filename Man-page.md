@@ -10,6 +10,33 @@
 
 testssl.sh is a free command line tool which checks a server's service on any port for the support of TLS/SSL ciphers, protocols as well as cryptographic flaws and much more.
 
+The output rate findings by color (screen) or severity (file output) so that you are able to tell whether something is good or bad. The (screen) output has several sections in which classes of checks are being performed. To ease readability on the screen it aligns and indents the output properly.
+
+Except DNS lookups it doesn't use any third parties for checks, it's only you who sees the result and you also can use it internally on your LAN.
+
+Portability is another core feature, it runs under any Unix-like stack (Linux, *BSD, MacOS X, WSL=bash on Windows, Cygwin and MSYS2). ``/bin/bash`` (also version 3) is a prerequisite as well as standard utilities like awk, sed, tr and head. This can be of BSD, System 5 or GNU flavor whereas grep from System V is not yet supported.
+
+### GENERAL
+
+``testssl.sh <hostname>`` is the so-called default run which does a number of checks and puts out the results colorized (ANSI and termcap) on the screen. Following checks are being done (order of appearance):
+
+0) displays a banner (see below), does a DNS lookup also for further IP addresses and does for the returned IP address a reverse lookup. Last but not least a service check is being done.
+
+1) SSL/TLS protocol check
+
+2) standard cipher categories to give you upfront an idea for the ciphers supported
+
+3) checks (perfect) forward secrecy: ciphers and elliptical curves
+
+4) server preferences
+
+5)
+
+6) 
+
+
+### OPTIONS
+
 Options are either short or long options. All options requiring a value can be called with or without '=' e.g. ``testssl.sh -t=smtp --wide --openssl=/usr/bin/openssl <URI>`` is equivalent to ``testssl.sh --starttls smtp --wide --openssl /usr/bin/openssl <URI>``. Some options can also be preset via ENV variables. ``WIDE=true OPENSSL=/usr/bin/openssl testssl.sh --starttls smtp <URI>`` would be the equivalent to the aforementioned examples. Preference has the command line over ENV.  
 
 ``\<URI\>`` or ``\<FILE\>`` needs always to be the last parameter. 
@@ -60,6 +87,11 @@ The nmap output always returns IP addresses and -- only if there's a PTR DNS rec
 ``--bugs``                    does some workarounds for buggy servers like padding for old F5 devices. The option is passed as ``-bug`` to openssl when needed, see ``s_client(1)``. For the socket part testssl.sh tries its best without that option to cope with broken server implementations.
 
 ``--assuming-http``           testssl.sh does upfront a protocol detection on the application layer. In cases where for some reasons the usage of HTTP cannot be automatically detected you may want to use this option. It helps you to tell testssl.sh not to skip HTTP specific tests and to run the client simulation with browsers. Sometimes also the severity depends on the application protocol, e.g. SHA1 signed certificates, the lack of any SAN matches and some vulnerabilities will be punished harder when checking a web server as opposed to a mail server.
+
+``-n, --no-dns``               testssl.sh does no DNS lookups. It's useful if you either can't or are not willing to do DNS lookups. The latter applies e.g. to some pentests, the former could e.g. help you to avoid timeouts by DNS lookups.
+
+``--sneaky``                   As a friendly feature for the server side testssl.sh uses a user agent ``TLS tester from <URL>`` (HTTP). With this option your traces are less verbose and a firefox user agent is being used. Be aware that it doesn't hide your activities.
+
 
 ##### DEFAULT CHECKS
 
