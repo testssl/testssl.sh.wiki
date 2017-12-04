@@ -9,7 +9,8 @@ Needed info:
   1. testssl.sh command line
   1. openssl version used (``testssl.sh -b 2>/dev/null | head -16 | tail -3``)
   1. Your operating system (``uname -a``)
-  1. what was happening (output is useful!) and what did you expect  
+  1. what was happening (output is needed) 
+  1. what did you expect ?
 
 Internal IPs are not useful as the bug likely can't be reproduced. 
 
