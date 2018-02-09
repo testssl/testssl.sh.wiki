@@ -1,3 +1,5 @@
+# Please note this is deprecated. The man page is kept and maintained @ https://github.com/drwetter/testssl.sh/tree/2.9dev/doc
+
 
 ## NAME
    testssl.sh -- check encryption of SSL/TLS servers
